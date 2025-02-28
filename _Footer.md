@@ -1,1 +1,1 @@
-This is custom footer
+This is custom footer. This is present in all pages.
