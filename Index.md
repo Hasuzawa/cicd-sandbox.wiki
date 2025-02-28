@@ -12,4 +12,4 @@ this will direct to another wiki page in this repo.
 this will direct to a file in the repo. we specify the file by relative path on repository here,
 in real project a canonical url is recommended.
 
-[infra main file](../../blob/main/infra/main.tf)
+[infra main file](../blob/main/infra/main.tf)
