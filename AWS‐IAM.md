@@ -51,3 +51,9 @@ erDiagram
 AWS role can be assigned to resource and external agents as well, thus it is the most flexible unit to control acl.
 
 user and group are more for human users
+
+
+## Best Practice
+
+- The path argument of user, group, role can be used as a filtering condition when applying policy
+[aws blog on iam paths](https://aws.amazon.com/blogs/security/optimize-aws-administration-with-iam-paths/)
