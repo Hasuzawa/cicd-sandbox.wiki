@@ -11,7 +11,7 @@ erDiagram
   role
   policy
 
-  user |o -- |{ group : can-belong-to
+  user |o -- o{ group : can-belong-to
   group |o -- o{ role : can-act-as
   role |o -- o{ policy : can-be-granted
 
