@@ -48,3 +48,6 @@ erDiagram
   role || -- || role_policy : relate
   policy || -- || role_policy : relate
 ```
+AWS role can be assigned to resource and external agents as well, thus it is the most flexible unit to control acl.
+
+user and group are more for human users
