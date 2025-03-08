@@ -12,8 +12,8 @@ erDiagram
   policy
 
   user || -- |{ group : belongs-to
-  group |o -- o{ role : has
-  role |o -- o{ policy : is-granted
+  group |o -- o{ role : can-act-as
+  role |o -- o{ policy : can-be-granted
 
 ```
 
