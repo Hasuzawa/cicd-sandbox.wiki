@@ -38,11 +38,13 @@ erDiagram
   user }| -- || group_membership : relate
   group || -- || group_membership : relate
 
+  group || -- || group_policy_attachment : relate
+  policy || -- || group_policy_attachment : relate
   
+  role || -- || role_policy_attachment : relate
+  policy || -- || role_policy_attachment : relate
   
 
   role || -- || role_policy : relate
   policy || -- || role_policy : relate
-
-  
 ```
