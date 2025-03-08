@@ -1,6 +1,6 @@
 ## IAM
 
-The prefix aws_iam is omitted here
+The prefix aws_iam_ is omitted here
 ```mermaid
 ---
 title: IAM resource in Terraform
