@@ -53,6 +53,24 @@ AWS role can be assigned to resource and external agents as well, thus it is the
 user and group are more for human users
 
 
+### Assign policy to ec2 instances
+
+```mermaid
+---
+title: From policy to ec2
+---
+erDiagram
+  policy
+  role
+  instance_profile
+  instance
+  
+  policy }| -- |{ role : relate
+  role || -- || instance_profile : relate
+  instance_profile || -- || instance : assigned-to
+```
+
+
 ## Best Practice
 
 - The path argument of user, group, role can be used as a filtering condition when applying policy
